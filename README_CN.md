@@ -16,6 +16,7 @@
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
 ![Server Ops](https://img.shields.io/badge/-服务器运维-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Android Reverse](https://img.shields.io/badge/-安卓逆向-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Frontend Reverse](https://img.shields.io/badge/-前端逆向-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ## 🎮 游戏爱好
 - ✈️ 微软模拟飞行2024

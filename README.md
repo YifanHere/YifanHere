@@ -16,6 +16,7 @@
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
 ![Server Ops](https://img.shields.io/badge/-Server_Operations-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Android Reverse](https://img.shields.io/badge/-Android_Reverse_Engineering-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Frontend Reverse](https://img.shields.io/badge/-Frontend_Reverse_Engineering-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ## 🎮 Gaming Interests
 - ✈️ Microsoft Flight Simulator 2024
